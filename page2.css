@@ -1,0 +1,75 @@
+body {
+  background-image: url("images/download4.avif");
+}
+
+
+.rat-type {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  background-color: #fffafc;
+  font-family: 'Quicksand', sans-serif;
+}
+
+
+
+.rat-type h2 {
+  color: #b56576;
+  
+}
+
+.rat-type img {
+  width: 550px;
+  height: 350px;
+  border-radius: 20px; 
+  display: block;
+  margin: 0 auto 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.pink {
+  background-color: #ffe6ef; border-left: 6px solid #ffb3c6; 
+  
+
+} 
+
+
+
+
+
+.blue {
+  background-color: #e3f2fd; border-left: 6px solid #90caf9; 
+}
+
+
+
+
+.purple {
+  background-color: #f3e8ff; border-left: 6px solid #c7a4ff;
+}
+
+
+
+
+.yellow {
+  background-color: #fff8e1; border-left: 6px solid #ffecb3; 
+}
+
+
+
+
+.green {
+  background-color: #e6f5ea; border-left: 6px solid #a8e6a1; 
+ 
+}
+
+h1 {
+  color: #b56576;
+  margin-top: 40px;
+  text-align: center;
+  font-family: 'Pacifico', cursive;
+}
+

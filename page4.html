@@ -1,0 +1,86 @@
+
+<html lang="en">
+<head>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+
+  <!-- tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Phoebe Baughn">
+
+
+
+
+  <title>Rat links 🐭✨</title>
+
+
+  <!--Stylesheets-->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="page4.css">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="top-nav">
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="page1.html">Rat Facts & Fun Info</a>
+      <a href="page2.html">Rat Care & Tips</a>
+      <a href="page3.html">Rat Behavior Around the World</a>
+      <a href="page4.html">Rat links zone</a>
+      <a href="forms.html">Contact Us</a>
+    </div>
+  </nav>
+
+  <h1>🐭✨ Rat Links ✨🐭</h1>
+  <p>Click a rat below to explore more!</p>
+
+  <div class="image-link">
+    <a href="https://www.nationalgeographic.com/animals/mammals/facts/rats" target="_blank">
+      <img src="images/Rat4.jpg" alt="Cute Rat">
+    </a>
+
+    <a href="https://www.britannica.com/animal/rat" target="_blank">
+      <img src="images/Rat1.jpg" alt="Cute Rat">
+    </a>
+
+    <a href="https://wdfw.wa.gov/species-habitats/living/species-facts/rats" target="_blank">
+      <img src="images/Rat3.jpg" alt="Cute Rat">
+    </a>
+  </div>
+
+
+<button onclick="showFact()">Show a Rat Fact 🐭</button>
+<p id="fact"></p>
+
+<script>
+  const facts = [
+    "Some rats steal food in teams — one distracts while the other grabs.!",
+    "Rats can survive longer than camels without water..",
+    "Rats perform “joy jumps” (called Freudensprünge) when excited..",
+    "They can learn navigation faster than some robots..",
+    "Rats can be trained to detect tuberculosis, outperforming lab machines."
+
+  ];
+
+  function showFact() {
+    const randomFact = facts[Math.floor(Math.random() * facts.length)];
+    document.getElementById("fact").innerText = randomFact;
+  }
+</script>
+
+
+
+
+
+
+
+
+
+  <footer>©ᓚᘏᕐᐷ 2025</footer>
+
+</body>
+</html>
+
